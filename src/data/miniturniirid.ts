@@ -77,7 +77,7 @@ export const miniTournaments: MiniTournament[] = [
     organizerUrl: "https://www.instagram.com/baltic_fighting_game_league/",
     prizePool: "100€",
     placements: ["50€", "30€", "20€"],
-    image: "/images/miniturniirid/2xko.png",
+    image: "/images/miniturniirid/2xko.webp",
   },
   {
     title: "Super Smash Bros. Ultimate",
@@ -95,7 +95,7 @@ export const miniTournaments: MiniTournament[] = [
     organizerUrl: "https://www.instagram.com/baltic_fighting_game_league/",
     prizePool: "100€",
     placements: ["50€", "30€", "20€"],
-    image: "/images/miniturniirid/invincible_vs.png",
+    image: "/images/miniturniirid/invincible_vs.webp",
   },
   {
     title: "Marvel Tokon: Fighting Souls",
@@ -104,7 +104,7 @@ export const miniTournaments: MiniTournament[] = [
     organizerUrl: "https://www.instagram.com/baltic_fighting_game_league/",
     prizePool: "100€",
     placements: ["50€", "30€", "20€"],
-    image: "/images/miniturniirid/marvel_tokon.png",
+    image: "/images/miniturniirid/marvel_tokon.webp",
   },
   {
     title: "Avatar Legends: The Fighting Game",
@@ -159,6 +159,6 @@ export const miniTournaments: MiniTournament[] = [
     category: "other",
     prizePool: "50€",
     placements: ["25€", "15€", "10€"],
-    image: "/images/miniturniirid/dwarf_escape.png",
+    image: "/images/miniturniirid/dwarf_escape.webp",
   },
 ];
