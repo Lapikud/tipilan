@@ -67,7 +67,7 @@ export default async function Tourney({
         <TournamentCard
           title="LEAGUE OF LEGENDS"
           buttonHref="/turniirid/lol"
-          backgroundImage="/images/landing/lol_tournament.png"
+          backgroundImage="/images/landing/lol_tournament.webp"
           objectPosition="bottom left"
           className="border-b-0 min-h-[50vh]"
         />
