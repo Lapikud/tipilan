@@ -18,21 +18,21 @@ interface Sponsor {
 const highlightedSponsors: Sponsor[] = [
   {
     href: "https://taltech.ee",
-    src: "/sponsors/taltech-color.png",
+    src: "/sponsors/taltech-color.webp",
     alt: "Taltech (Tallinna Tehnikaülikool)",
     width: 192,
     height: 192,
   },
   {
     href: "https://www.redbull.com/ee-et/",
-    src: "/sponsors/redbull-wordmark-trimmed.png",
+    src: "/sponsors/redbull-wordmark-trimmed.webp",
     alt: "Red Bull",
     width: 3509,
     height: 2480,
   },
   {
     href: "https://www.stillframe.ee/",
-    src: "/sponsors/still-frame-trimmed.png",
+    src: "/sponsors/still-frame-trimmed.webp",
     alt: "Still Frame",
     width: 1335,
     height: 1617,
@@ -46,7 +46,7 @@ const highlightedSponsors: Sponsor[] = [
   },
   {
     href: "https://www.tomorrow.ee/",
-    src: "/sponsors/nt.png",
+    src: "/sponsors/nt.webp",
     alt: "Network Tomorrow",
     width: 300,
     height: 200,
@@ -108,7 +108,7 @@ const sponsors: Sponsor[] = [
   // Gaming and technology
   {
     href: "https://k-space.ee/",
-    src: "/sponsors/k-space_ee-white.png",
+    src: "/sponsors/k-space_ee-white.webp",
     alt: "K-Space",
     width: 244,
     height: 244,
@@ -116,21 +116,21 @@ const sponsors: Sponsor[] = [
   },
   {
     href: "https://www.instagram.com/baltic_fighting_game_league/",
-    src: "/sponsors/BFGL.png",
+    src: "/sponsors/BFGL.webp",
     alt: "BFGL",
     width: 192,
     height: 192,
   },
   {
     href: "https://www.simracing.ee/",
-    src: "/sponsors/EVAL.png",
+    src: "/sponsors/EVAL.webp",
     alt: "EVAL",
     width: 200,
     height: 200,
   },
   {
     href: "https://www.linkedin.com/company/gamedev-guild/",
-    src: "/sponsors/estonian-gamedev-guild-trimmed.png",
+    src: "/sponsors/estonian-gamedev-guild-trimmed.webp",
     alt: "Estonian Gamedev Guild",
     width: 244,
     height: 244,
@@ -138,7 +138,7 @@ const sponsors: Sponsor[] = [
   },
   {
     href: "https://www.egda.ee/",
-    src: "/sponsors/EGDA.png",
+    src: "/sponsors/EGDA.webp",
     alt: "Estonian Game Developers Association",
     width: 344,
     height: 344,
@@ -152,21 +152,21 @@ const sponsors: Sponsor[] = [
   },
   {
     href: "https://alzgamer.ee/",
-    src: "/sponsors/alzgamer.png",
+    src: "/sponsors/alzgamer.webp",
     alt: "AlzGamer",
     width: 200,
     height: 200,
   },
   {
     href: "https://ingame.ee/",
-    src: "/sponsors/ingame.png",
+    src: "/sponsors/ingame.webp",
     alt: "iNGAME",
     width: 164,
     height: 164,
   },
   {
     href: "https://2fast.ee/",
-    src: "/sponsors/2fast-trimmed.png",
+    src: "/sponsors/2fast-trimmed.webp",
     alt: "2FAST",
     width: 244,
     height: 244,
@@ -175,35 +175,35 @@ const sponsors: Sponsor[] = [
   // Activities and culture
   {
     href: "https://www.elamusgolf.eu/",
-    src: "/sponsors/elamusgolf.png",
+    src: "/sponsors/elamusgolf.webp",
     alt: "Elamusgolf",
     width: 164,
     height: 164,
   },
   {
     href: "https://parkminigolf.ee/",
-    src: "/sponsors/park_minigolf.png",
+    src: "/sponsors/park_minigolf.webp",
     alt: "Park Minigolf",
     width: 200,
     height: 200,
   },
   {
     href: "https://www.lemongym.ee/",
-    src: "/sponsors/lemongym.png",
+    src: "/sponsors/lemongym.webp",
     alt: "Lemongym",
     width: 144,
     height: 144,
   },
   {
     href: "https://www.kino.ee/",
-    src: "/sponsors/Artis_logo_white_text.png",
+    src: "/sponsors/Artis_logo_white_text.webp",
     alt: "Artis Kino",
     width: 344,
     height: 344,
   },
   {
     href: "https://www.tallinn.ee/et/mank",
-    src: "/sponsors/mank-trimmed.png",
+    src: "/sponsors/mank-trimmed.webp",
     alt: "Mustamäe Avatud Noortekeskus",
     width: 200,
     height: 244,
@@ -212,7 +212,7 @@ const sponsors: Sponsor[] = [
   // Accommodation
   {
     href: "https://www.academichostel.com/en/",
-    src: "/sponsors/academic-hostel.png",
+    src: "/sponsors/academic-hostel.webp",
     alt: "Academic Hostel",
     width: 524,
     height: 338,
@@ -221,14 +221,14 @@ const sponsors: Sponsor[] = [
   // Food and drink
   {
     href: "https://retroburger.ee/",
-    src: "/sponsors/retro-burger.png",
+    src: "/sponsors/retro-burger.webp",
     alt: "Retro Burger",
     width: 1024,
     height: 1024,
   },
   {
     href: "https://pokebowl.ee/",
-    src: "/sponsors/poke-bowl.png",
+    src: "/sponsors/poke-bowl.webp",
     alt: "Poké Bowl",
     width: 685,
     height: 432,
