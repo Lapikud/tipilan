@@ -60,6 +60,7 @@ export default function HeroSection() {
               width={512}
               height={439}
               alt="TalTech student award"
+              sizes="180px"
               className="h-auto w-45 shrink-0 object-contain"
             />
             <p
