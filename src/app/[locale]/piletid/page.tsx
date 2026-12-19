@@ -163,7 +163,7 @@ export default async function Tickets({
           features={t.raw("tickets.lan.features")}
           buttonText={t("tickets.buyButton")}
           buttonHref="https://fienta.com/et/tipilan"
-          backgroundImage="/images/landing/explore_teaser.png"
+          backgroundImage="/images/landing/explore_teaser.webp"
           backgroundOpacity={100}
           soldOut={ticketSoldOut.lan}
           soldOutText={t("tickets.soldOut")}
